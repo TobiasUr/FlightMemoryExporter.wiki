@@ -1,4 +1,4 @@
-1. place <a href="https://github.com/TobiasUr/FlightMemoryExporter/tree/main/chromedriver"> chromedriver.exe</a> into the same folder as <a href="https://github.com/TobiasUr/FlightMemoryExporter/blob/main/Main.py">Main.py</a>
+1. open <a href="https://github.com/TobiasUr/FlightMemoryExporter/blob/main/Main.py">Main.py</a> in an editor of your choice
 
 2. install:
 * <a href="https://openpyxl.readthedocs.io/en/stable/tutorial.html">openpyxl</a>
