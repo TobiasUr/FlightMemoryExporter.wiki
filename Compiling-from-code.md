@@ -5,5 +5,6 @@
 * <a href="https://beautiful-soup-4.readthedocs.io/en/latest/#installing-beautiful-soup">beautiful soup</a>
 * <a href="https://docs.python.org/3/library/tkinter.html">tkinter</a>
 * <a href="https://selenium-python.readthedocs.io/installation.html">selenium</a>
+* <a href="https://www.google.com/chrome/">Google Chrome</a> 
 
 3. compile and run
